@@ -1,0 +1,229 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-06-08T00:41:04.160+05:30  INFO 20212 --- [           main] c.lexmatch.LexmatchBackendApplication    : Starting LexmatchBackendApplication v1.0.0 using Java 21.0.7 with PID 20212 (C:\Users\makandar.fareen\LexMatch\lexmatch-backend\target\lexmatch-backend-1.0.0.jar started by makandar.fareen in C:\Users\makandar.fareen\LexMatch\lexmatch-backend)
+2026-06-08T00:41:04.164+05:30 DEBUG 20212 --- [           main] c.lexmatch.LexmatchBackendApplication    : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-06-08T00:41:04.164+05:30  INFO 20212 --- [           main] c.lexmatch.LexmatchBackendApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-08T00:41:05.172+05:30  INFO 20212 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-08T00:41:05.286+05:30  INFO 20212 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 96 ms. Found 6 JPA repository interfaces.
+2026-06-08T00:41:05.954+05:30  INFO 20212 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-08T00:41:05.961+05:30  INFO 20212 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-08T00:41:05.962+05:30  INFO 20212 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-06-08T00:41:06.000+05:30  INFO 20212 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-08T00:41:06.001+05:30  INFO 20212 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1771 ms
+2026-06-08T00:41:06.221+05:30  INFO 20212 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-08T00:41:06.330+05:30  INFO 20212 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-06-08T00:41:06.395+05:30  INFO 20212 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-08T00:41:06.682+05:30  INFO 20212 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-08T00:41:06.714+05:30  INFO 20212 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-08T00:41:07.076+05:30  INFO 20212 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e5e6573
+2026-06-08T00:41:07.078+05:30  INFO 20212 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-08T00:41:07.128+05:30  WARN 20212 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-08T00:41:08.088+05:30  INFO 20212 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-08T00:41:08.178+05:30  INFO 20212 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-08T00:41:08.539+05:30  INFO 20212 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-08T00:41:09.249+05:30  WARN 20212 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-08T00:41:09.266+05:30  WARN 20212 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 56ebdc0c-129f-4779-95e1-84cfadc211da
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-08T00:41:09.597+05:30  INFO 20212 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@108a7fff, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@56f8ab05, org.springframework.security.web.context.SecurityContextHolderFilter@47a05ad8, org.springframework.security.web.header.HeaderWriterFilter@3aa4d595, org.springframework.web.filter.CorsFilter@652855c4, org.springframework.security.web.authentication.logout.LogoutFilter@7701b695, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5275d709, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@21523e1b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@619dc070, org.springframework.security.web.access.ExceptionTranslationFilter@729a98e9, org.springframework.security.web.access.intercept.AuthorizationFilter@47e02a89]
+2026-06-08T00:41:09.854+05:30  INFO 20212 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-06-08T00:41:09.880+05:30  INFO 20212 --- [           main] c.lexmatch.LexmatchBackendApplication    : Started LexmatchBackendApplication in 6.175 seconds (process running for 6.803)
+2026-06-08T00:41:09.883+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Initializing database with test data...
+2026-06-08T00:41:10.159+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Existing data cleared. Inserting test data...
+2026-06-08T00:41:10.183+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Users inserted. Inserting lawyers...
+2026-06-08T00:41:10.189+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Lawyers inserted. Inserting cases...
+2026-06-08T00:41:10.197+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Cases inserted. Inserting conversations...
+2026-06-08T00:41:10.204+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Conversations inserted. Inserting chat messages...
+2026-06-08T00:41:10.220+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Chat messages inserted. Inserting case history...
+2026-06-08T00:41:10.223+05:30  INFO 20212 --- [           main] c.lexmatch.config.DatabaseInitializer    : Database initialization complete! All test data loaded successfully.
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? limit ?
+Hibernate: insert into users (created_at,email,name,password,role) values (?,?,?,?,?)
+Seeded admin user: admin@lexmatch.local / admin123
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=? where id=?
+Hashed existing plain-text password for user: admin@lexmatch.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=? where id=?
+Hashed existing plain-text password for user: rajesh@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=? where id=?
+Hashed existing plain-text password for user: priya@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=? where id=?
+Hashed existing plain-text password for user: amit@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=? where id=?
+Hashed existing plain-text password for user: john@client.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=? where id=?
+Hashed existing plain-text password for user: alice@client.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=? where id=?
+Hashed existing plain-text password for user: bob@client.com
+2026-06-08T00:41:26.830+05:30  INFO 20212 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-08T00:41:26.830+05:30  INFO 20212 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-08T00:41:26.831+05:30  INFO 20212 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-06-08T00:41:26.838+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /api/login
+2026-06-08T00:41:26.842+05:30  WARN 20212 --- [nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/login' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-08T00:41:26.853+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /api/login
+2026-06-08T00:41:26.898+05:30 DEBUG 20212 --- [nio-8080-exec-1] com.lexmatch.service.UserService         : Attempting login for email: rajesh@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+2026-06-08T00:41:27.046+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:41:36.245+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/lawyer/1
+2026-06-08T00:41:36.247+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/lawyer/1
+Hibernate: select c1_0.id,c1_0.client_id,c1_0.client_name,c1_0.created_at,c1_0.lawyer_id,c1_0.lawyer_name,c1_0.status from conversations c1_0 where c1_0.lawyer_id=?
+2026-06-08T00:41:36.270+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:41:44.678+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/lawyer/2
+2026-06-08T00:41:44.679+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/lawyer/2
+Hibernate: select c1_0.id,c1_0.client_id,c1_0.client_name,c1_0.created_at,c1_0.lawyer_id,c1_0.lawyer_name,c1_0.status from conversations c1_0 where c1_0.lawyer_id=?
+2026-06-08T00:41:44.684+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:42:25.487+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T00:42:25.489+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T00:42:25.498+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:43:05.951+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /api/login
+2026-06-08T00:43:05.952+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /api/login
+2026-06-08T00:43:05.953+05:30 DEBUG 20212 --- [nio-8080-exec-6] com.lexmatch.service.UserService         : Attempting login for email: john@client.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+2026-06-08T00:43:06.066+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:43:25.258+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/login
+2026-06-08T00:43:25.258+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /api/login
+2026-06-08T00:43:25.259+05:30 DEBUG 20212 --- [nio-8080-exec-8] com.lexmatch.service.UserService         : Attempting login for email: priya@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+2026-06-08T00:43:25.353+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:43:34.427+05:30 DEBUG 20212 --- [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /api/login
+2026-06-08T00:43:34.428+05:30 DEBUG 20212 --- [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /api/login
+2026-06-08T00:43:34.428+05:30 DEBUG 20212 --- [nio-8080-exec-9] com.lexmatch.service.UserService         : Attempting login for email: amit@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+2026-06-08T00:43:34.575+05:30 DEBUG 20212 --- [nio-8080-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:43:44.134+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/lawyer/3
+2026-06-08T00:43:44.135+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/lawyer/3
+Hibernate: select c1_0.id,c1_0.client_id,c1_0.client_name,c1_0.created_at,c1_0.lawyer_id,c1_0.lawyer_name,c1_0.status from conversations c1_0 where c1_0.lawyer_id=?
+2026-06-08T00:43:44.141+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:46:17.391+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/login
+2026-06-08T00:46:17.407+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /api/login
+2026-06-08T00:46:17.410+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /api/login
+2026-06-08T00:46:17.413+05:30 DEBUG 20212 --- [nio-8080-exec-3] com.lexmatch.service.UserService         : Attempting login for email: john@client.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+2026-06-08T00:46:17.523+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:46:18.446+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/case/my/5
+2026-06-08T00:46:18.455+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/case/my/5
+2026-06-08T00:46:18.459+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/case/my/5
+2026-06-08T00:46:18.463+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /api/case/my/5
+2026-06-08T00:46:18.464+05:30 DEBUG 20212 --- [nio-8080-exec-6] com.lexmatch.service.CaseService         : Fetching cases for client: 5
+Hibernate: select c1_0.id,c1_0.budget,c1_0.case_type,c1_0.client_id,c1_0.created_at,c1_0.description,c1_0.location,c1_0.status,c1_0.urgency from cases c1_0 where c1_0.client_id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+2026-06-08T00:46:18.481+05:30 DEBUG 20212 --- [nio-8080-exec-6] com.lexmatch.service.CaseService         : Found 1 cases
+2026-06-08T00:46:18.496+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:46:18.497+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /api/case/my/5
+2026-06-08T00:46:18.499+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /api/case/my/5
+2026-06-08T00:46:18.500+05:30 DEBUG 20212 --- [nio-8080-exec-7] com.lexmatch.service.CaseService         : Fetching cases for client: 5
+Hibernate: select c1_0.id,c1_0.budget,c1_0.case_type,c1_0.client_id,c1_0.created_at,c1_0.description,c1_0.location,c1_0.status,c1_0.urgency from cases c1_0 where c1_0.client_id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+2026-06-08T00:46:18.507+05:30 DEBUG 20212 --- [nio-8080-exec-7] com.lexmatch.service.CaseService         : Found 1 cases
+2026-06-08T00:46:18.509+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:46:18.766+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T00:46:18.767+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T00:46:18.769+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T00:59:49.615+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T00:59:49.617+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T00:59:49.620+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:02.656+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /api/login
+2026-06-08T01:00:02.658+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /api/login
+2026-06-08T01:00:02.659+05:30 DEBUG 20212 --- [nio-8080-exec-2] com.lexmatch.service.UserService         : Attempting login for email: rajesh@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+2026-06-08T01:00:02.789+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:03.689+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/lawyer/status/2
+2026-06-08T01:00:03.694+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/lawyer/status/2
+2026-06-08T01:00:03.696+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /api/lawyer/status/2
+2026-06-08T01:00:03.699+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T01:00:03.698+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /api/lawyer/status/2
+2026-06-08T01:00:03.699+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T01:00:03.700+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:03.700+05:30 DEBUG 20212 --- [nio-8080-exec-5] c.lexmatch.controller.LawyerController   : Fetching lawyer status for userId: 2
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+2026-06-08T01:00:03.721+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:03.722+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /api/lawyer/status/2
+2026-06-08T01:00:03.723+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /api/lawyer/status/2
+2026-06-08T01:00:03.724+05:30 DEBUG 20212 --- [nio-8080-exec-7] c.lexmatch.controller.LawyerController   : Fetching lawyer status for userId: 2
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+2026-06-08T01:00:03.733+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:06.013+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/chat/lawyer/2
+2026-06-08T01:00:06.014+05:30 DEBUG 20212 --- [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/chat/lawyer/2
+2026-06-08T01:00:06.021+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/lawyer/2
+2026-06-08T01:00:06.022+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/lawyer/2
+2026-06-08T01:00:06.024+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T01:00:06.025+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+Hibernate: select c1_0.id,c1_0.client_id,c1_0.client_name,c1_0.created_at,c1_0.lawyer_id,c1_0.lawyer_name,c1_0.status from conversations c1_0 where c1_0.lawyer_id=?
+2026-06-08T01:00:06.025+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:06.029+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:06.031+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/lawyer/2
+2026-06-08T01:00:06.032+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/lawyer/2
+Hibernate: select c1_0.id,c1_0.client_id,c1_0.client_name,c1_0.created_at,c1_0.lawyer_id,c1_0.lawyer_name,c1_0.status from conversations c1_0 where c1_0.lawyer_id=?
+2026-06-08T01:00:06.039+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:07.237+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/chat/2
+2026-06-08T01:00:07.240+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/2
+2026-06-08T01:00:07.241+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/2
+Hibernate: select cm1_0.id,cm1_0.conversation_id,cm1_0.sender_id,cm1_0.sender_name,cm1_0.sent_at,cm1_0.text from chat_messages cm1_0 where cm1_0.conversation_id=? order by cm1_0.sent_at
+2026-06-08T01:00:07.252+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:13.673+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T01:00:13.673+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T01:00:13.674+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:16.130+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T01:00:16.130+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T01:00:16.131+05:30 DEBUG 20212 --- [nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:18.900+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T01:00:18.901+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T01:00:18.903+05:30 DEBUG 20212 --- [nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:21.718+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/login
+2026-06-08T01:00:21.718+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /api/login
+2026-06-08T01:00:21.719+05:30 DEBUG 20212 --- [nio-8080-exec-8] com.lexmatch.service.UserService         : Attempting login for email: rajesh@lawyer.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+2026-06-08T01:00:21.848+05:30 DEBUG 20212 --- [nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:21.872+05:30 DEBUG 20212 --- [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/lawyer/status/2
+2026-06-08T01:00:21.873+05:30 DEBUG 20212 --- [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/lawyer/status/2
+2026-06-08T01:00:21.876+05:30 DEBUG 20212 --- [nio-8080-exec-9] c.lexmatch.controller.LawyerController   : Fetching lawyer status for userId: 2
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+2026-06-08T01:00:21.885+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T01:00:21.886+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T01:00:21.887+05:30 DEBUG 20212 --- [nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:21.890+05:30 DEBUG 20212 --- [nio-8080-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:21.891+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/lawyer/status/2
+2026-06-08T01:00:21.891+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/lawyer/status/2
+2026-06-08T01:00:21.893+05:30 DEBUG 20212 --- [io-8080-exec-10] c.lexmatch.controller.LawyerController   : Fetching lawyer status for userId: 2
+Hibernate: select l1_0.id,l1_0.bci_certificate,l1_0.bio,l1_0.user_email,l1_0.enrollment_number,l1_0.experience_years,l1_0.location,l1_0.min_budget,l1_0.user_name,l1_0.registered_at,l1_0.specialization,l1_0.approval_status,l1_0.user_id from lawyers l1_0 where l1_0.user_id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+2026-06-08T01:00:21.905+05:30 DEBUG 20212 --- [io-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:23.520+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/lawyer/2
+2026-06-08T01:00:23.523+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/lawyer/2
+Hibernate: select c1_0.id,c1_0.client_id,c1_0.client_name,c1_0.created_at,c1_0.lawyer_id,c1_0.lawyer_name,c1_0.status from conversations c1_0 where c1_0.lawyer_id=?
+2026-06-08T01:00:23.533+05:30 DEBUG 20212 --- [nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:23.536+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/lawyer/2
+2026-06-08T01:00:23.537+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/lawyer/2
+Hibernate: select c1_0.id,c1_0.client_id,c1_0.client_name,c1_0.created_at,c1_0.lawyer_id,c1_0.lawyer_name,c1_0.status from conversations c1_0 where c1_0.lawyer_id=?
+2026-06-08T01:00:23.539+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-06-08T01:00:23.540+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-06-08T01:00:23.541+05:30 DEBUG 20212 --- [nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:23.542+05:30 DEBUG 20212 --- [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-08T01:00:34.020+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/chat/2
+2026-06-08T01:00:34.021+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /api/chat/2
+Hibernate: select cm1_0.id,cm1_0.conversation_id,cm1_0.sender_id,cm1_0.sender_name,cm1_0.sent_at,cm1_0.text from chat_messages cm1_0 where cm1_0.conversation_id=? order by cm1_0.sent_at
+2026-06-08T01:00:34.031+05:30 DEBUG 20212 --- [nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
